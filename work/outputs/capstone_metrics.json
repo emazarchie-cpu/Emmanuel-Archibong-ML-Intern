@@ -1,0 +1,96 @@
+{
+  "data": "starter slice, content_refresh_anonymized.csv",
+  "n": 7816,
+  "clients": 28,
+  "base_rate": 0.3678,
+  "seed": 42,
+  "sklearn": "1.9.1",
+  "results": {
+    "Random pick": {
+      "P@20": 0.3678,
+      "P@50": 0.3678,
+      "avg_precision": 0.3678,
+      "fold_P@50_mean": 0.3678,
+      "fold_P@50_sd": null,
+      "missed_clicks_top50": 299.8807
+    },
+    "Rule": {
+      "P@20": 0.9,
+      "P@50": 0.9,
+      "avg_precision": 0.6078,
+      "fold_P@50_mean": 0.712,
+      "fold_P@50_sd": 0.1285,
+      "missed_clicks_top50": 7242.2597
+    },
+    "Logistic regression": {
+      "P@20": 0.9,
+      "P@50": 0.84,
+      "avg_precision": 0.6713,
+      "fold_P@50_mean": 0.82,
+      "fold_P@50_sd": 0.1449,
+      "missed_clicks_top50": 2124.418
+    },
+    "Random forest": {
+      "P@20": 0.95,
+      "P@50": 0.96,
+      "avg_precision": 0.7135,
+      "fold_P@50_mean": 0.86,
+      "fold_P@50_sd": 0.1327,
+      "missed_clicks_top50": 1349.2704
+    },
+    "Forest x rule (exploratory)": {
+      "P@20": 1.0,
+      "P@50": 0.96,
+      "avg_precision": 0.653,
+      "fold_P@50_mean": 0.768,
+      "fold_P@50_sd": 0.1453,
+      "missed_clicks_top50": 6816.7986
+    }
+  },
+  "fold_p50": {
+    "Rule": [
+      0.88,
+      0.7,
+      0.6,
+      0.8,
+      0.58
+    ],
+    "Logistic regression": [
+      0.96,
+      0.82,
+      0.58,
+      0.9,
+      0.84
+    ],
+    "Random forest": [
+      1.0,
+      0.92,
+      0.66,
+      0.92,
+      0.8
+    ],
+    "Forest x rule (exploratory)": [
+      0.96,
+      0.72,
+      0.64,
+      0.88,
+      0.64
+    ]
+  },
+  "forest_random_split_fold_p50_mean": 0.948,
+  "queue_pages": 7583,
+  "ctr_repeatability": {
+    "1-99": 0.111,
+    "100-499": 0.204,
+    "500-999": 0.267,
+    "1,000-2,999": 0.403,
+    "3,000-9,999": 0.616,
+    "10,000+": 0.768
+  },
+  "top50_reason_codes": {
+    "stable_low_ctr": 37,
+    "impression_surge": 6,
+    "ctr_rising": 6,
+    "zero_clicks": 1
+  }
+}
