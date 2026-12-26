@@ -1,0 +1,65 @@
+{
+  "label": "last-30d CTR < 0.5 * tier mean last-30d CTR",
+  "features_window": "days 31-90 back",
+  "split": "GroupKFold(5) by client, out-of-fold",
+  "seed": 42,
+  "sklearn": "1.9.1",
+  "n": 7816,
+  "results": {
+    "base rate (random pick)": {
+      "P@20": 0.3678,
+      "P@50": 0.3678,
+      "P@500": 0.3678,
+      "avg_precision": 0.3678,
+      "mean_fold_P@50": 0.3678,
+      "missed_clicks_in_top50": 299.8807
+    },
+    "Week-4 rule (baseline)": {
+      "P@20": 0.9,
+      "P@50": 0.9,
+      "P@500": 0.724,
+      "avg_precision": 0.6078,
+      "mean_fold_P@50": 0.712,
+      "missed_clicks_in_top50": 7242.2597
+    },
+    "logistic regression": {
+      "P@20": 0.9,
+      "P@50": 0.84,
+      "P@500": 0.754,
+      "avg_precision": 0.6713,
+      "mean_fold_P@50": 0.82,
+      "missed_clicks_in_top50": 2124.418
+    },
+    "decision tree (depth 3)": {
+      "P@20": 0.55,
+      "P@50": 0.54,
+      "P@500": 0.608,
+      "avg_precision": 0.6289,
+      "mean_fold_P@50": 0.72,
+      "missed_clicks_in_top50": 151.296
+    },
+    "random forest": {
+      "P@20": 0.95,
+      "P@50": 0.96,
+      "P@500": 0.854,
+      "avg_precision": 0.7135,
+      "mean_fold_P@50": 0.86,
+      "missed_clicks_in_top50": 1349.2704
+    }
+  },
+  "exploratory_forest_x_rule": {
+    "P@20": 1.0,
+    "P@50": 0.96,
+    "P@500": 0.79,
+    "avg_precision": 0.653,
+    "mean_fold_P@50": 0.768,
+    "missed_clicks_in_top50": 6816.7986
+  },
+  "forest_p50_other_seeds": [
+    0.94,
+    0.96,
+    0.96,
+    0.96,
+    0.96
+  ]
+}
