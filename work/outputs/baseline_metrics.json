@@ -1,0 +1,22 @@
+{
+  "rule": "impressions * max(0, tier_mean_ctr - page_ctr) / 100",
+  "impression_floor": 1000,
+  "position_tiers": [
+    "top_3",
+    "page_1",
+    "striking"
+  ],
+  "queue_rows": 9998,
+  "queue_flagged": 6515,
+  "time_check": {
+    "feature_window": "days 31-90 back",
+    "label_window": "last 30 days",
+    "label": "last-30d CTR < 0.5 * tier mean last-30d CTR",
+    "min_last_30d_impressions": 300,
+    "n": 7816,
+    "base_rate": 0.368,
+    "precision_at_20": 0.9,
+    "precision_at_50": 0.9,
+    "impressions_only_precision_at_50": 0.46
+  }
+}
